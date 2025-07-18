@@ -24,7 +24,7 @@ Bu uygulama, kamu kurumları için eğitim ve bilgilendirme videolarına otomati
 ### Adımlar
 1. Projeyi klonlayın:
    ```bash
-   git clone https://github.com/muhammedesat_demir/video-icerik-ekleme.git
+   git clone https://ciblab.dev/Besinci-Kat/video-icerik-ekleme
    cd video-icerik-ekleme
    ```
 
@@ -128,9 +128,3 @@ Bu proje kamu kurumları için geliştirilmiştir. Cumhurbaşkanlığı İletiş
 3. Değişikliklerinizi commit edin (`git commit -m 'Add some AmazingFeature'`)
 4. Branch'inizi push edin (`git push origin feature/AmazingFeature`)
 5. Pull Request oluşturun
-
-## 📞 İletişim
-
-Muhammed Esat Demir - [@muhammedesat_demir](https://github.com/muhammedesat_demir)
-
-Proje Linki: [https://github.com/muhammedesat_demir/video-icerik-ekleme](https://github.com/muhammedesat_demir/video-icerik-ekleme) 
