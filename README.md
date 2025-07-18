@@ -128,3 +128,7 @@ Bu proje kamu kurumları için geliştirilmiştir. Cumhurbaşkanlığı İletiş
 3. Değişikliklerinizi commit edin (`git commit -m 'Add some AmazingFeature'`)
 4. Branch'inizi push edin (`git push origin feature/AmazingFeature`)
 5. Pull Request oluşturun
+
+## İletişim
+- ai@iletisim.gov.tr
+- demirmuhammedesat@gmail.com
